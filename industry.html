@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Discover PCE 2026's industry features - sustainability initiatives, educational programs, community impact, and coffee industry insights.">
+  <meta name="keywords" content="coffee sustainability, coffee education, coffee community, industry insights, Philippine coffee industry">
+  
+  <title>Industry Features - Philippine Coffee Expo 2026</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <style>
+    .feature-hero {
+      background: linear-gradient(135deg, rgba(111, 78, 55, 0.9) 0%, rgba(62, 39, 35, 0.9) 100%),
+                  url('assets/images/gallery/coffee-farm.jpg') center/cover;
+      color: var(--white);
+      padding: 6rem 0;
+      text-align: center;
+    }
+    
+    .feature-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: var(--transition-normal);
+      height: 100%;
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .feature-image {
+      height: 250px;
+      overflow: hidden;
+    }
+    
+    .feature-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition-slow);
+    }
+    
+    .feature-card:hover .feature-image img {
+      transform: scale(1.1);
+    }
+    
+    .impact-stat {
+      text-align: center;
+      padding: 2rem;
+    }
+    
+    .impact-number {
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--primary-color);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    
+    .impact-label {
+      font-size: 1.1rem;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+    
+    .timeline {
+      position: relative;
+      padding: 2rem 0;
+    }
+    
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 100%;
+      background: var(--primary-color);
+    }
+    
+    .timeline-item {
+      margin-bottom: 3rem;
+      position: relative;
+    }
+    
+    .timeline-content {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      width: 45%;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-content {
+      margin-left: auto;
+    }
+    
+    .timeline-dot {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 20px;
+      height: 20px;
+      background: var(--accent-color);
+      border: 4px solid var(--white);
+      border-radius: 50%;
+      box-shadow: var(--shadow-md);
+      top: 2rem;
+    }
+    
+    @media (max-width: 768px) {
+      .timeline::before {
+        left: 20px;
+      }
+      
+      .timeline-content {
+        width: calc(100% - 60px);
+        margin-left: 60px !important;
+      }
+      
+      .timeline-dot {
+        left: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <img src="assets/images/logo/pce-logo.png" alt="Philippine Coffee Expo 2026 Logo" onerror="this.style.display='none'">
+        <span class="logo-text">PCE 2026</span>
+      </div>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="theme.html" class="nav-link">Theme</a></li>
+        <li><a href="program.html" class="nav-link">Program</a></li>
+        <li><a href="speakers.html" class="nav-link">Speakers</a></li>
+        <li><a href="exhibitors.html" class="nav-link">Exhibitors</a></li>
+        <li><a href="tickets.html" class="nav-link btn btn-primary">Get Tickets</a></li>
+      </ul>
+      
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  
+  <!-- Page Hero -->
+  <section class="feature-hero">
+    <div class="container">
+      <h1 style="color: var(--white); font-size: 3rem;">Industry Features</h1>
+      <p style="font-size: 1.3rem; color: var(--light-color);">Driving positive change in the Philippine coffee industry</p>
+    </div>
+  </section>
+  
+  <!-- Sustainability Initiatives Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Sustainability Initiatives</h2>
+        <p class="section-subtitle">Building a sustainable future for Philippine coffee</p>
+      </div>
+      
+      <div class="grid grid-3">
+        <div class="feature-card">
+          <div class="feature-image">
+            <img src="assets/images/gallery/sustainable-farming.jpg" alt="Sustainable Farming" onerror="this.src='https://via.placeholder.com/400x250/6F4E37/FFFFFF?text=Sustainable+Farming'">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Climate-Resilient Farming</h3>
+            <p class="card-text">Supporting farmers in adopting climate-resilient practices including shade-grown coffee, soil conservation, and water management techniques that protect the environment while improving yields.</p>
+            <ul style="margin-top: 1rem;">
+              <li>Agroforestry programs</li>
+              <li>Organic certification support</li>
+              <li>Climate adaptation training</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-image">
+            <img src="assets/images/gallery/renewable-energy.jpg" alt="Renewable Energy" onerror="this.src='https://via.placeholder.com/400x250/6F4E37/FFFFFF?text=Renewable+Energy'">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Renewable Energy</h3>
+            <p class="card-text">Promoting the use of renewable energy in coffee processing and roasting facilities, reducing carbon footprint and operational costs for coffee businesses.</p>
+            <ul style="margin-top: 1rem;">
+              <li>Solar-powered processing</li>
+              <li>Energy-efficient roasters</li>
+              <li>Carbon offset programs</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-image">
+            <img src="assets/images/gallery/waste-reduction.jpg" alt="Waste Reduction" onerror="this.src='https://via.placeholder.com/400x250/6F4E37/FFFFFF?text=Waste+Reduction'">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Circular Economy</h3>
+            <p class="card-text">Implementing circular economy principles by converting coffee waste into valuable products like compost, biofuel, and eco-friendly packaging materials.</p>
+            <ul style="margin-top: 1rem;">
+              <li>Coffee pulp composting</li>
+              <li>Biodegradable packaging</li>
+              <li>Waste-to-energy projects</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Educational Programs Section -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Educational Programs</h2>
+        <p class="section-subtitle">Empowering the coffee community through knowledge</p>
+      </div>
+      
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-6">
+          <img src="assets/images/gallery/training.jpg" alt="Coffee Training" class="img-fluid rounded" style="box-shadow: var(--shadow-lg);" onerror="this.src='https://via.placeholder.com/600x400/6F4E37/FFFFFF?text=Coffee+Training'">
+        </div>
+        <div class="col-lg-6">
+          <h3>Farmer Training Programs</h3>
+          <p>Comprehensive training programs designed to improve farming practices, quality control, and business skills for coffee farmers across the Philippines.</p>
+          
+          <h4 class="mt-4">Program Highlights:</h4>
+          <ul>
+            <li><strong>Good Agricultural Practices (GAP):</strong> Modern farming techniques and quality standards</li>
+            <li><strong>Post-Harvest Processing:</strong> Proper drying, fermentation, and storage methods</li>
+            <li><strong>Quality Assessment:</strong> Cupping skills and quality grading</li>
+            <li><strong>Business Management:</strong> Record-keeping, pricing, and market access</li>
+            <li><strong>Cooperative Development:</strong> Building strong farmer organizations</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="row align-items-center">
+        <div class="col-lg-6 order-lg-2">
+          <img src="assets/images/gallery/barista-training.jpg" alt="Barista Training" class="img-fluid rounded" style="box-shadow: var(--shadow-lg);" onerror="this.src='https://via.placeholder.com/600x400/6F4E37/FFFFFF?text=Barista+Training'">
+        </div>
+        <div class="col-lg-6 order-lg-1">
+          <h3>Professional Development</h3>
+          <p>Certification programs and skill development courses for coffee professionals at all levels, from entry-level baristas to master roasters.</p>
+          
+          <h4 class="mt-4">Available Certifications:</h4>
+          <ul>
+            <li><strong>SCA Certifications:</strong> Barista, Brewing, Roasting, Green Coffee, Sensory</li>
+            <li><strong>Q-Grader Certification:</strong> Professional coffee tasting and grading</li>
+            <li><strong>Roasting Masterclasses:</strong> Advanced roasting techniques</li>
+            <li><strong>Café Management:</strong> Business operations and customer service</li>
+            <li><strong>Latte Art:</strong> From basics to advanced techniques</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Community Impact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Community Impact</h2>
+        <p class="section-subtitle">Creating positive change in coffee-growing communities</p>
+      </div>
+      
+      <!-- Impact Statistics -->
+      <div class="grid grid-4 mb-5">
+        <div class="impact-stat">
+          <div class="impact-number">5,000+</div>
+          <div class="impact-label">Farmers Supported</div>
+        </div>
+        
+        <div class="impact-stat">
+          <div class="impact-number">50+</div>
+          <div class="impact-label">Communities Reached</div>
+        </div>
+        
+        <div class="impact-stat">
+          <div class="impact-number">₱10M+</div>
+          <div class="impact-label">Income Generated</div>
+        </div>
+        
+        <div class="impact-stat">
+          <div class="impact-number">100+</div>
+          <div class="impact-label">Cooperatives Formed</div>
+        </div>
+      </div>
+      
+      <!-- Community Stories -->
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="card feature-card">
+            <div class="feature-image">
+              <img src="assets/images/gallery/women-farmers.jpg" alt="Women in Coffee" onerror="this.src='https://via.placeholder.com/400x250/6F4E37/FFFFFF?text=Women+in+Coffee'">
+            </div>
+            <div class="card-body">
+              <h4 class="card-title">Women Empowerment</h4>
+              <p class="card-text">Supporting women coffee farmers through training, leadership development, and access to markets. Our programs have helped over 2,000 women become successful coffee entrepreneurs.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-4">
+          <div class="card feature-card">
+            <div class="feature-image">
+              <img src="assets/images/gallery/youth-coffee.jpg" alt="Youth in Coffee" onerror="this.src='https://via.placeholder.com/400x250/6F4E37/FFFFFF?text=Youth+in+Coffee'">
+            </div>
+            <div class="card-body">
+              <h4 class="card-title">Youth Engagement</h4>
+              <p class="card-text">Attracting young people to coffee farming through modern techniques, technology integration, and entrepreneurship opportunities, ensuring the industry's future.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-4">
+          <div class="card feature-card">
+            <div class="feature-image">
+              <img src="assets/images/gallery/indigenous.jpg" alt="Indigenous Communities" onerror="this.src='https://via.placeholder.com/400x250/6F4E37/FFFFFF?text=Indigenous+Communities'">
+            </div>
+            <div class="card-body">
+              <h4 class="card-title">Indigenous Communities</h4>
+              <p class="card-text">Preserving traditional coffee-growing knowledge while providing indigenous communities with fair market access and sustainable livelihood opportunities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Industry Insights Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title" style="color: var(--accent-color);">Industry Insights & Trends</h2>
+        <p class="section-subtitle" style="color: var(--light-color);">Key developments shaping the Philippine coffee industry</p>
+      </div>
+      
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title"><i class="fas fa-chart-line" style="color: var(--primary-color);"></i> Market Growth</h3>
+            <p class="card-text">The Philippine specialty coffee market is experiencing rapid growth, with increasing domestic consumption and export opportunities.</p>
+            <ul class="mt-3">
+              <li>15% annual growth in specialty coffee segment</li>
+              <li>Rising international recognition of Philippine origins</li>
+              <li>Expanding café culture in urban centers</li>
+              <li>Growing demand for premium local coffee</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title"><i class="fas fa-seedling" style="color: var(--primary-color);"></i> Quality Focus</h3>
+            <p class="card-text">Increasing emphasis on quality over quantity, with farmers and processors investing in better practices and equipment.</p>
+            <ul class="mt-3">
+              <li>Adoption of specialty processing methods</li>
+              <li>Investment in quality control equipment</li>
+              <li>Growing number of Q-graders and certified professionals</li>
+              <li>Participation in international competitions</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title"><i class="fas fa-laptop-code" style="color: var(--primary-color);"></i> Digital Transformation</h3>
+            <p class="card-text">Technology is revolutionizing how coffee is produced, traded, and consumed in the Philippines.</p>
+            <ul class="mt-3">
+              <li>Blockchain for supply chain transparency</li>
+              <li>E-commerce platforms for direct sales</li>
+              <li>Mobile apps for farmer education</li>
+              <li>Digital payment systems</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body">
+            <h3 class="card-title"><i class="fas fa-handshake" style="color: var(--primary-color);"></i> Direct Trade</h3>
+            <p class="card-text">Growing trend of direct relationships between farmers and roasters, ensuring fair prices and quality consistency.</p>
+            <ul class="mt-3">
+              <li>Elimination of middlemen</li>
+              <li>Better prices for farmers</li>
+              <li>Quality transparency</li>
+              <li>Long-term partnerships</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Resources Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Resources for Professionals</h2>
+        <p class="section-subtitle">Tools and information to support your coffee business</p>
+      </div>
+      
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-body text-center">
+            <i class="fas fa-book fa-3x mb-3" style="color: var(--primary-color);"></i>
+            <h4 class="card-title">Industry Reports</h4>
+            <p class="card-text">Access comprehensive reports on market trends, production statistics, and industry analysis.</p>
+            <a href="#" class="btn btn-outline mt-3">Download Reports</a>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body text-center">
+            <i class="fas fa-users fa-3x mb-3" style="color: var(--primary-color);"></i>
+            <h4 class="card-title">Networking Directory</h4>
+            <p class="card-text">Connect with coffee professionals, suppliers, and buyers through our industry directory.</p>
+            <a href="#" class="btn btn-outline mt-3">Browse Directory</a>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body text-center">
+            <i class="fas fa-graduation-cap fa-3x mb-3" style="color: var(--primary-color);"></i>
+            <h4 class="card-title">Training Calendar</h4>
+            <p class="card-text">View upcoming training programs, workshops, and certification courses.</p>
+            <a href="#" class="btn btn-outline mt-3">View Calendar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="section section-light">
+    <div class="container text-center">
+      <h2>Be Part of the Movement</h2>
+      <p style="font-size: 1.2rem; max-width: 700px; margin: 1.5rem auto;">Join us at PCE 2026 to learn more about these initiatives and discover how you can contribute to building a sustainable, innovative, and inclusive Philippine coffee industry.</p>
+      
+      <div class="btn-group mt-4">
+        <a href="tickets.html" class="btn btn-primary btn-lg">Get Your Tickets</a>
+        <a href="contact.html" class="btn btn-outline btn-lg">Get Involved</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Philippine Coffee Expo 2026</h4>
+          <p>The premier coffee industry event in the Philippines, bringing together the entire coffee value chain.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html" class="footer-link">About PCE</a>
+            <a href="theme.html" class="footer-link">2026 Theme</a>
+            <a href="program.html" class="footer-link">Program</a>
+            <a href="speakers.html" class="footer-link">Speakers</a>
+            <a href="exhibitors.html" class="footer-link">Exhibitors</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>For Visitors</h4>
+          <div class="footer-links">
+            <a href="tickets.html" class="footer-link">Get Tickets</a>
+            <a href="visitor-info.html" class="footer-link">Visitor Information</a>
+            <a href="visitor-info.html#faq" class="footer-link">FAQs</a>
+            <a href="visitor-info.html#venue" class="footer-link">Venue & Travel</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <div class="footer-links">
+            <a href="contact.html" class="footer-link">Contact Form</a>
+            <a href="mailto:info@philippinecoffeeexpo.com" class="footer-link">info@philippinecoffeeexpo.com</a>
+            <a href="tel:+63123456789" class="footer-link">+63 (2) 1234-5678</a>
+            <a href="industry.html" class="footer-link">Industry Features</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Philippine Coffee Expo. All rights reserved. | Organized by Philippine Coffee Guild</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Back to Top Button -->
+  <button id="backToTop" style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background-color: var(--primary-color); color: white; border: none; border-radius: 50%; cursor: pointer; display: none; align-items: center; justify-content: center; box-shadow: var(--shadow-lg); z-index: 999; transition: var(--transition-normal);" onmouseover="this.style.backgroundColor='var(--dark-color)'" onmouseout="this.style.backgroundColor='var(--primary-color)'">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JavaScript -->
+  <script src="assets/js/main.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore exhibitors and sponsors at PCE 2026. Connect with leading coffee brands, equipment suppliers, and industry partners.">
+  <meta name="keywords" content="PCE 2026 exhibitors, coffee brands, coffee equipment, coffee sponsors, exhibitor directory">
+  
+  <title>Exhibitors & Sponsors - Philippine Coffee Expo 2026</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <style>
+    .search-box {
+      max-width: 600px;
+      margin: 0 auto 3rem;
+    }
+    
+    .search-input {
+      width: 100%;
+      padding: 1rem 1.5rem;
+      border: 2px solid var(--primary-color);
+      border-radius: 50px;
+      font-size: 1.1rem;
+    }
+    
+    .search-input:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(111, 78, 55, 0.2);
+    }
+    
+    .category-filters {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 3rem;
+    }
+    
+    .category-btn {
+      padding: 0.75rem 1.5rem;
+      background: var(--white);
+      border: 2px solid var(--primary-color);
+      color: var(--primary-color);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      font-weight: 600;
+      transition: var(--transition-fast);
+    }
+    
+    .category-btn:hover,
+    .category-btn.active {
+      background: var(--primary-color);
+      color: var(--white);
+    }
+    
+    .exhibitor-card {
+      transition: var(--transition-normal);
+    }
+    
+    .exhibitor-logo {
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      background: var(--light-color);
+      border-bottom: 1px solid #e0e0e0;
+    }
+    
+    .exhibitor-logo img {
+      max-height: 100%;
+      max-width: 100%;
+      object-fit: contain;
+    }
+    
+    .booth-number {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      background: var(--primary-color);
+      color: var(--white);
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      margin-top: 1rem;
+    }
+    
+    .sponsor-tier {
+      text-align: center;
+      padding: 3rem 0;
+    }
+    
+    .tier-badge {
+      display: inline-block;
+      padding: 0.5rem 2rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    
+    .tier-platinum {
+      background: linear-gradient(135deg, #E5E4E2 0%, #BCC6CC 100%);
+      color: var(--dark-color);
+    }
+    
+    .tier-gold {
+      background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+      color: var(--dark-color);
+    }
+    
+    .tier-silver {
+      background: linear-gradient(135deg, #C0C0C0 0%, #A8A8A8 100%);
+      color: var(--dark-color);
+    }
+    
+    .tier-bronze {
+      background: linear-gradient(135deg, #CD7F32 0%, #B87333 100%);
+      color: var(--white);
+    }
+    
+    .sponsor-logos {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .sponsor-logo-item {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      transition: var(--transition-normal);
+    }
+    
+    .sponsor-logo-item:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .sponsor-logo-item img {
+      max-height: 80px;
+      max-width: 200px;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <img src="assets/images/logo/pce-logo.png" alt="Philippine Coffee Expo 2026 Logo" onerror="this.style.display='none'">
+        <span class="logo-text">PCE 2026</span>
+      </div>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="theme.html" class="nav-link">Theme</a></li>
+        <li><a href="program.html" class="nav-link">Program</a></li>
+        <li><a href="speakers.html" class="nav-link">Speakers</a></li>
+        <li><a href="exhibitors.html" class="nav-link">Exhibitors</a></li>
+        <li><a href="tickets.html" class="nav-link btn btn-primary">Get Tickets</a></li>
+      </ul>
+      
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  
+  <!-- Page Hero -->
+  <section class="hero" style="padding: 4rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Exhibitors & Sponsors</h1>
+        <p>Discover leading coffee brands, equipment suppliers, and industry partners</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Exhibitor Directory Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Exhibitor Directory</h2>
+        <p class="section-subtitle">Over 200 exhibitors showcasing the best in coffee</p>
+      </div>
+      
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" id="exhibitorSearch" class="search-input" placeholder="Search exhibitors by name or category...">
+      </div>
+      
+      <!-- Category Filters -->
+      <div class="category-filters">
+        <button class="category-btn active" data-filter="all">All Exhibitors</button>
+        <button class="category-btn" data-filter="coffee-brands">Coffee Brands</button>
+        <button class="category-btn" data-filter="equipment">Equipment & Machines</button>
+        <button class="category-btn" data-filter="roasters">Roasters</button>
+        <button class="category-btn" data-filter="suppliers">Suppliers & Distributors</button>
+        <button class="category-btn" data-filter="services">Services & Technology</button>
+      </div>
+      
+      <!-- Exhibitors Grid -->
+      <div class="grid grid-3">
+        
+        <!-- Exhibitor 1 -->
+        <div class="card exhibitor-card" data-category="coffee-brands">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/brand-1.png" alt="Philippine Specialty Coffee" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Coffee+Brand'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Philippine Specialty Coffee Co.</h4>
+            <p class="card-text">Premium single-origin Philippine coffee from Benguet, Sagada, and Davao regions.</p>
+            <span class="booth-number">Booth A-12</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Exhibitor 2 -->
+        <div class="card exhibitor-card" data-category="equipment">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/equipment-1.png" alt="Espresso Machines Pro" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Equipment'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Espresso Machines Pro</h4>
+            <p class="card-text">Commercial espresso machines, grinders, and café equipment from leading manufacturers.</p>
+            <span class="booth-number">Booth B-05</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Exhibitor 3 -->
+        <div class="card exhibitor-card" data-category="roasters">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/roaster-1.png" alt="Artisan Roasters Manila" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Roaster'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Artisan Roasters Manila</h4>
+            <p class="card-text">Small-batch specialty coffee roasters focusing on Philippine and Asian origins.</p>
+            <span class="booth-number">Booth C-18</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Exhibitor 4 -->
+        <div class="card exhibitor-card" data-category="suppliers">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/supplier-1.png" alt="Coffee Packaging Solutions" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Supplier'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Coffee Packaging Solutions</h4>
+            <p class="card-text">Sustainable packaging materials, bags, and containers for coffee businesses.</p>
+            <span class="booth-number">Booth D-22</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Exhibitor 5 -->
+        <div class="card exhibitor-card" data-category="services">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/tech-1.png" alt="Coffee Tech Solutions" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Technology'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Coffee Tech Solutions</h4>
+            <p class="card-text">POS systems, inventory management, and digital solutions for coffee shops.</p>
+            <span class="booth-number">Booth E-08</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Exhibitor 6 -->
+        <div class="card exhibitor-card" data-category="coffee-brands">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/brand-2.png" alt="Barako Coffee Heritage" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Coffee+Brand'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Barako Coffee Heritage</h4>
+            <p class="card-text">Authentic Kapeng Barako from Batangas, preserving traditional Filipino coffee culture.</p>
+            <span class="booth-number">Booth A-25</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Exhibitor 7 -->
+        <div class="card exhibitor-card" data-category="equipment">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/equipment-2.png" alt="Grinder Masters" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Equipment'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Grinder Masters</h4>
+            <p class="card-text">Professional coffee grinders for commercial and home use, featuring precision grinding.</p>
+            <span class="booth-number">Booth B-14</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Exhibitor 8 -->
+        <div class="card exhibitor-card" data-category="roasters">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/roaster-2.png" alt="Mountain Coffee Roasters" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Roaster'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Mountain Coffee Roasters</h4>
+            <p class="card-text">Specialty roasters highlighting high-altitude Philippine coffee with unique profiles.</p>
+            <span class="booth-number">Booth C-07</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Exhibitor 9 -->
+        <div class="card exhibitor-card" data-category="suppliers">
+          <div class="exhibitor-logo">
+            <img src="assets/images/exhibitors/supplier-2.png" alt="Barista Tools & Accessories" onerror="this.src='https://via.placeholder.com/200x100/6F4E37/FFFFFF?text=Supplier'">
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">Barista Tools & Accessories</h4>
+            <p class="card-text">Complete range of barista tools, tampers, pitchers, and café accessories.</p>
+            <span class="booth-number">Booth D-31</span>
+            <div class="mt-3">
+              <a href="#" class="btn btn-outline btn-sm">Visit Website</a>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+      <div class="text-center mt-5">
+        <p style="font-size: 1.1rem; color: var(--text-light);">And 190+ more exhibitors to discover at PCE 2026!</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Sponsors Section -->
+  <section id="sponsors" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Our Sponsors</h2>
+        <p class="section-subtitle">Thank you to our valued partners supporting PCE 2026</p>
+      </div>
+      
+      <!-- Platinum Sponsors -->
+      <div class="sponsor-tier">
+        <div class="tier-badge tier-platinum">
+          <i class="fas fa-crown"></i> Platinum Sponsors
+        </div>
+        <div class="sponsor-logos">
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/platinum-1.png" alt="Platinum Sponsor 1" onerror="this.src='https://via.placeholder.com/200x80/E5E4E2/333333?text=Platinum+Sponsor'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/platinum-2.png" alt="Platinum Sponsor 2" onerror="this.src='https://via.placeholder.com/200x80/E5E4E2/333333?text=Platinum+Sponsor'">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Gold Sponsors -->
+      <div class="sponsor-tier">
+        <div class="tier-badge tier-gold">
+          <i class="fas fa-medal"></i> Gold Sponsors
+        </div>
+        <div class="sponsor-logos">
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/gold-1.png" alt="Gold Sponsor 1" onerror="this.src='https://via.placeholder.com/180x70/FFD700/333333?text=Gold+Sponsor'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/gold-2.png" alt="Gold Sponsor 2" onerror="this.src='https://via.placeholder.com/180x70/FFD700/333333?text=Gold+Sponsor'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/gold-3.png" alt="Gold Sponsor 3" onerror="this.src='https://via.placeholder.com/180x70/FFD700/333333?text=Gold+Sponsor'">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Silver Sponsors -->
+      <div class="sponsor-tier">
+        <div class="tier-badge tier-silver">
+          <i class="fas fa-award"></i> Silver Sponsors
+        </div>
+        <div class="sponsor-logos">
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/silver-1.png" alt="Silver Sponsor 1" onerror="this.src='https://via.placeholder.com/160x60/C0C0C0/333333?text=Silver+Sponsor'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/silver-2.png" alt="Silver Sponsor 2" onerror="this.src='https://via.placeholder.com/160x60/C0C0C0/333333?text=Silver+Sponsor'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/silver-3.png" alt="Silver Sponsor 3" onerror="this.src='https://via.placeholder.com/160x60/C0C0C0/333333?text=Silver+Sponsor'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/silver-4.png" alt="Silver Sponsor 4" onerror="this.src='https://via.placeholder.com/160x60/C0C0C0/333333?text=Silver+Sponsor'">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Bronze Sponsors -->
+      <div class="sponsor-tier">
+        <div class="tier-badge tier-bronze">
+          <i class="fas fa-certificate"></i> Bronze Sponsors
+        </div>
+        <div class="sponsor-logos">
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/bronze-1.png" alt="Bronze Sponsor 1" onerror="this.src='https://via.placeholder.com/140x50/CD7F32/FFFFFF?text=Bronze'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/bronze-2.png" alt="Bronze Sponsor 2" onerror="this.src='https://via.placeholder.com/140x50/CD7F32/FFFFFF?text=Bronze'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/bronze-3.png" alt="Bronze Sponsor 3" onerror="this.src='https://via.placeholder.com/140x50/CD7F32/FFFFFF?text=Bronze'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/bronze-4.png" alt="Bronze Sponsor 4" onerror="this.src='https://via.placeholder.com/140x50/CD7F32/FFFFFF?text=Bronze'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/bronze-5.png" alt="Bronze Sponsor 5" onerror="this.src='https://via.placeholder.com/140x50/CD7F32/FFFFFF?text=Bronze'">
+          </div>
+          <div class="sponsor-logo-item">
+            <img src="assets/images/sponsors/bronze-6.png" alt="Bronze Sponsor 6" onerror="this.src='https://via.placeholder.com/140x50/CD7F32/FFFFFF?text=Bronze'">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Become an Exhibitor Section -->
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h2>Become an Exhibitor</h2>
+          <p class="lead">Showcase your brand to thousands of coffee professionals and enthusiasts at PCE 2026.</p>
+          
+          <h4 class="mt-4">Benefits of Exhibiting:</h4>
+          <ul style="list-style: none; padding-left: 0;">
+            <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;"></i> Direct access to 10,000+ attendees</li>
+            <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;"></i> Networking with industry decision-makers</li>
+            <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;"></i> Product demonstrations and launches</li>
+            <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;"></i> Brand visibility and marketing opportunities</li>
+            <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;"></i> Lead generation and sales opportunities</li>
+            <li style="margin-bottom: 1rem;"><i class="fas fa-check-circle" style="color: var(--success); margin-right: 0.5rem;"></i> Inclusion in event marketing materials</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">Exhibitor Inquiry Form</h3>
+              <form id="exhibitorForm">
+                <div class="form-group">
+                  <label for="companyName" class="form-label">Company Name *</label>
+                  <input type="text" id="companyName" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="contactPerson" class="form-label">Contact Person *</label>
+                  <input type="text" id="contactPerson" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="exhibitorEmail" class="form-label">Email Address *</label>
+                  <input type="email" id="exhibitorEmail" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="phone" class="form-label">Phone Number *</label>
+                  <input type="tel" id="phone" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="boothSize" class="form-label">Preferred Booth Size *</label>
+                  <select id="boothSize" class="form-control form-select" required>
+                    <option value="">Select booth size</option>
+                    <option value="3x3">3m x 3m (Standard)</option>
+                    <option value="3x6">3m x 6m (Medium)</option>
+                    <option value="6x6">6m x 6m (Large)</option>
+                    <option value="custom">Custom Size</option>
+                  </select>
+                </div>
+                
+                <div class="form-group">
+                  <label for="inquiryMessage" class="form-label">Additional Information</label>
+                  <textarea id="inquiryMessage" class="form-control" rows="4" placeholder="Tell us about your company and what you'd like to exhibit..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary w-100">Submit Inquiry</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Sponsorship Opportunities -->
+  <section class="section section-dark">
+    <div class="container text-center">
+      <h2 style="color: var(--accent-color);">Sponsorship Opportunities</h2>
+      <p style="font-size: 1.2rem; max-width: 700px; margin: 1.5rem auto; color: var(--light-color);">Partner with PCE 2026 and gain maximum visibility among coffee industry professionals and enthusiasts.</p>
+      
+      <div class="grid grid-4 mt-5">
+        <div class="card">
+          <div class="card-body text-center">
+            <div class="tier-badge tier-platinum" style="font-size: 1rem; padding: 0.5rem 1rem;">Platinum</div>
+            <h3 class="mt-3">₱500,000</h3>
+            <ul style="text-align: left; margin-top: 1.5rem;">
+              <li>Prime booth location</li>
+              <li>Logo on all materials</li>
+              <li>Speaking opportunity</li>
+              <li>VIP passes (10)</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body text-center">
+            <div class="tier-badge tier-gold" style="font-size: 1rem; padding: 0.5rem 1rem;">Gold</div>
+            <h3 class="mt-3">₱300,000</h3>
+            <ul style="text-align: left; margin-top: 1.5rem;">
+              <li>Premium booth location</li>
+              <li>Logo on website</li>
+              <li>Social media mentions</li>
+              <li>VIP passes (6)</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body text-center">
+            <div class="tier-badge tier-silver" style="font-size: 1rem; padding: 0.5rem 1rem;">Silver</div>
+            <h3 class="mt-3">₱150,000</h3>
+            <ul style="text-align: left; margin-top: 1.5rem;">
+              <li>Standard booth location</li>
+              <li>Logo on website</li>
+              <li>Event recognition</li>
+              <li>VIP passes (4)</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body text-center">
+            <div class="tier-badge tier-bronze" style="font-size: 1rem; padding: 0.5rem 1rem;">Bronze</div>
+            <h3 class="mt-3">₱75,000</h3>
+            <ul style="text-align: left; margin-top: 1.5rem;">
+              <li>Booth space</li>
+              <li>Logo on website</li>
+              <li>Event listing</li>
+              <li>VIP passes (2)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-5">
+        <a href="contact.html" class="btn btn-primary btn-lg">Contact Us for Sponsorship</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Philippine Coffee Expo 2026</h4>
+          <p>The premier coffee industry event in the Philippines, bringing together the entire coffee value chain.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label

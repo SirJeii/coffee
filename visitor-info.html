@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Visitor information for PCE 2026 - venue details, FAQs, travel guide, accommodation, parking, and event policies.">
+  <meta name="keywords" content="PCE 2026 visitor info, venue map, event FAQs, travel guide, accommodation, parking">
+  
+  <title>Visitor Information - Philippine Coffee Expo 2026</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <style>
+    .info-card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      margin-bottom: 2rem;
+    }
+    
+    .info-card h3 {
+      color: var(--primary-color);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    
+    .info-card h3 i {
+      font-size: 1.5rem;
+    }
+    
+    .venue-map {
+      width: 100%;
+      height: 400px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    
+    .accordion-item {
+      margin-bottom: 1rem;
+    }
+    
+    .accordion-header {
+      background: var(--white);
+      padding: 1.5rem;
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-fast);
+    }
+    
+    .accordion-header:hover {
+      box-shadow: var(--shadow-md);
+    }
+    
+    .accordion-header.active {
+      background: var(--primary-color);
+      color: var(--white);
+    }
+    
+    .accordion-header h5 {
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    
+    .accordion-body {
+      padding: 1.5rem;
+      background: var(--light-color);
+      border-radius: var(--radius-md);
+      margin-top: 0.5rem;
+      display: none;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+    
+    .accordion-body.active {
+      display: block;
+    }
+    
+    .checklist {
+      list-style: none;
+      padding: 0;
+    }
+    
+    .checklist li {
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--light-color);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    
+    .checklist li:last-child {
+      border-bottom: none;
+    }
+    
+    .quick-facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    
+    .fact-item {
+      text-align: center;
+      padding: 1.5rem;
+      background: var(--light-color);
+      border-radius: var(--radius-md);
+    }
+    
+    .fact-item i {
+      font-size: 2.5rem;
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+    }
+    
+    .fact-item h4 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <img src="assets/images/logo/pce-logo.png" alt="Philippine Coffee Expo 2026 Logo" onerror="this.style.display='none'">
+        <span class="logo-text">PCE 2026</span>
+      </div>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="theme.html" class="nav-link">Theme</a></li>
+        <li><a href="program.html" class="nav-link">Program</a></li>
+        <li><a href="speakers.html" class="nav-link">Speakers</a></li>
+        <li><a href="exhibitors.html" class="nav-link">Exhibitors</a></li>
+        <li><a href="tickets.html" class="nav-link btn btn-primary">Get Tickets</a></li>
+      </ul>
+      
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  
+  <!-- Page Hero -->
+  <section class="hero" style="padding: 4rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Visitor Information</h1>
+        <p>Everything you need to know for your visit to PCE 2026</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Quick Facts Section -->
+  <section class="section">
+    <div class="container">
+      <div class="quick-facts">
+        <div class="fact-item">
+          <i class="fas fa-calendar-alt"></i>
+          <h4>Event Dates</h4>
+          <p>March 15-17, 2026<br>9:00 AM - 6:00 PM</p>
+        </div>
+        
+        <div class="fact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <h4>Venue</h4>
+          <p>SMX Convention Center<br>Mall of Asia Complex</p>
+        </div>
+        
+        <div class="fact-item">
+          <i class="fas fa-users"></i>
+          <h4>Expected Visitors</h4>
+          <p>10,000+<br>Industry Professionals</p>
+        </div>
+        
+        <div class="fact-item">
+          <i class="fas fa-store"></i>
+          <h4>Exhibitors</h4>
+          <p>200+<br>Coffee Brands & Suppliers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Venue Information Section -->
+  <section id="venue" class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Venue Information</h2>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-building"></i> SMX Convention Center</h3>
+            <p><strong>Address:</strong><br>
+            SMX Convention Center Manila<br>
+            Mall of Asia Complex, Seaside Boulevard<br>
+            Pasay City, Metro Manila, Philippines</p>
+            
+            <p><strong>Contact:</strong><br>
+            Phone: +63 (2) 8556-0680<br>
+            Email: info@smxconventioncenter.com</p>
+            
+            <h4 class="mt-4">Venue Features:</h4>
+            <ul>
+              <li>World-class convention facilities</li>
+              <li>Air-conditioned halls</li>
+              <li>Multiple food and beverage outlets</li>
+              <li>Free WiFi throughout the venue</li>
+              <li>Accessible facilities for PWDs</li>
+              <li>Prayer rooms available</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="venue-map">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.6447891234567!2d120.98234567890123!3d14.53456789012345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTTCsDMyJzA0LjQiTiAxMjDCsDU4JzU2LjQiRQ!5e0!3m2!1sen!2sph!4v1234567890123!5m2!1sen!2sph" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          
+          <div class="info-card mt-3">
+            <h3><i class="fas fa-directions"></i> Getting There</h3>
+            <p><strong>By Car:</strong> Take EDSA southbound, turn right at Roxas Boulevard, proceed to MOA Complex</p>
+            <p><strong>By Public Transport:</strong> Take LRT-1 to EDSA station, then ride bus/jeep to MOA</p>
+            <p><strong>By Taxi/Ride-hailing:</strong> Simply tell the driver "SMX Convention Center, MOA"</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Travel & Accommodation Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Travel & Accommodation</h2>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-plane"></i> From the Airport</h3>
+            <p><strong>Ninoy Aquino International Airport (NAIA)</strong></p>
+            <ul>
+              <li><strong>Terminal 1, 2, 3:</strong> 20-30 minutes by car</li>
+              <li><strong>Taxi fare:</strong> ₱200-300</li>
+              <li><strong>Grab/Uber:</strong> ₱150-250</li>
+              <li><strong>Airport shuttle:</strong> Available to MOA area</li>
+            </ul>
+            
+            <div class="alert" style="background: var(--light-color); padding: 1rem; border-radius: var(--radius-md); margin-top: 1rem;">
+              <i class="fas fa-info-circle" style="color: var(--primary-color);"></i>
+              <strong>Tip:</strong> Book airport transfers in advance during peak hours
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-hotel"></i> Recommended Hotels</h3>
+            <p><strong>Near the Venue (Walking Distance):</strong></p>
+            <ul>
+              <li>Conrad Manila - 5-star luxury</li>
+              <li>Marriott Hotel Manila - 5-star</li>
+              <li>Holiday Inn Express MOA - 3-star</li>
+            </ul>
+            
+            <p class="mt-3"><strong>Nearby Areas (5-10 minutes):</strong></p>
+            <ul>
+              <li>Sofitel Philippine Plaza - Luxury</li>
+              <li>Pan Pacific Manila - 5-star</li>
+              <li>City Garden Grand Hotel - Mid-range</li>
+            </ul>
+            
+            <p class="mt-3"><em>Special rates may be available for PCE 2026 attendees. Contact hotels directly and mention the event.</em></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Parking & Transportation Section -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-parking"></i> Parking Information</h3>
+            <p><strong>SMX Convention Center Parking:</strong></p>
+            <ul>
+              <li>Multi-level parking building</li>
+              <li>Over 2,000 parking slots</li>
+              <li>₱50 per hour</li>
+              <li>₱300 whole day rate</li>
+              <li>Valet parking available</li>
+            </ul>
+            
+            <p class="mt-3"><strong>Alternative Parking:</strong></p>
+            <ul>
+              <li>Mall of Asia parking areas</li>
+              <li>Nearby hotel parking (for guests)</li>
+            </ul>
+            
+            <div class="alert" style="background: var(--warning); color: var(--white); padding: 1rem; border-radius: var(--radius-md); margin-top: 1rem;">
+              <i class="fas fa-exclamation-triangle"></i>
+              <strong>Note:</strong> Parking fills up quickly. Arrive early or consider public transport.
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-bus"></i> Public Transportation</h3>
+            <p><strong>LRT/MRT:</strong></p>
+            <ul>
+              <li>LRT-1: Alight at EDSA station</li>
+              <li>Take bus/jeep to MOA Complex</li>
+              <li>Travel time: 10-15 minutes</li>
+            </ul>
+            
+            <p class="mt-3"><strong>Bus Routes:</strong></p>
+            <ul>
+              <li>EDSA Carousel - MOA route</li>
+              <li>Baclaran - MOA jeepneys</li>
+              <li>Various provincial buses stop at MOA</li>
+            </ul>
+            
+            <p class="mt-3"><strong>Ride-Hailing Apps:</strong></p>
+            <ul>
+              <li>Grab - Most popular option</li>
+              <li>Angkas - Motorcycle taxi</li>
+              <li>Regular taxis available</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- What to Bring Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">What to Bring</h2>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-check-square"></i> Essential Items</h3>
+            <ul class="checklist">
+              <li>
+                <i class="fas fa-ticket-alt" style="color: var(--primary-color);"></i>
+                <span><strong>Event ticket</strong> (printed or digital)</span>
+              </li>
+              <li>
+                <i class="fas fa-id-card" style="color: var(--primary-color);"></i>
+                <span><strong>Valid ID</strong> for registration</span>
+              </li>
+              <li>
+                <i class="fas fa-mobile-alt" style="color: var(--primary-color);"></i>
+                <span><strong>Mobile phone</strong> with charger/power bank</span>
+              </li>
+              <li>
+                <i class="fas fa-credit-card" style="color: var(--primary-color);"></i>
+                <span><strong>Payment methods</strong> (cash/cards)</span>
+              </li>
+              <li>
+                <i class="fas fa-address-card" style="color: var(--primary-color);"></i>
+                <span><strong>Business cards</strong> for networking</span>
+              </li>
+              <li>
+                <i class="fas fa-pen" style="color: var(--primary-color);"></i>
+                <span><strong>Notebook and pen</strong> for notes</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-lightbulb"></i> Recommended Items</h3>
+            <ul class="checklist">
+              <li>
+                <i class="fas fa-shopping-bag" style="color: var(--secondary-color);"></i>
+                <span><strong>Reusable bag</strong> for materials/purchases</span>
+              </li>
+              <li>
+                <i class="fas fa-water" style="color: var(--secondary-color);"></i>
+                <span><strong>Water bottle</strong> (refill stations available)</span>
+              </li>
+              <li>
+                <i class="fas fa-camera" style="color: var(--secondary-color);"></i>
+                <span><strong>Camera</strong> for photos (photography allowed)</span>
+              </li>
+              <li>
+                <i class="fas fa-laptop" style="color: var(--secondary-color);"></i>
+                <span><strong>Laptop/tablet</strong> if attending workshops</span>
+              </li>
+              <li>
+                <i class="fas fa-tshirt" style="color: var(--secondary-color);"></i>
+                <span><strong>Comfortable clothing</strong> and walking shoes</span>
+              </li>
+              <li>
+                <i class="fas fa-hand-sanitizer" style="color: var(--secondary-color);"></i>
+                <span><strong>Hand sanitizer</strong> and face mask</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Event Policies Section -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Event Policies & Guidelines</h2>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-shield-alt"></i> Safety & Security</h3>
+            <ul>
+              <li>Bag inspection at entrance</li>
+              <li>Metal detector screening</li>
+              <li>Security personnel on-site</li>
+              <li>Emergency exits clearly marked</li>
+              <li>First aid station available</li>
+            </ul>
+            
+            <h4 class="mt-4">Prohibited Items:</h4>
+            <ul>
+              <li>Weapons of any kind</li>
+              <li>Illegal substances</li>
+              <li>Outside food and beverages</li>
+              <li>Large bags/luggage</li>
+              <li>Professional recording equipment (without permit)</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="info-card">
+            <h3><i class="fas fa-universal-access"></i> Accessibility</h3>
+            <p>PCE 2026 is committed to providing an accessible experience for all attendees:</p>
+            <ul>
+              <li>Wheelchair-accessible entrances and facilities</li>
+              <li>Accessible restrooms</li>
+              <li>Elevators to all floors</li>
+              <li>Reserved seating for PWDs</li>
+              <li>Sign language interpreters (upon request)</li>
+              <li>Service animals welcome</li>
+            </ul>
+            
+            <p class="mt-3">For special assistance requests, contact us at <a href="mailto:accessibility@philippinecoffeeexpo.com">accessibility@philippinecoffeeexpo.com</a> at least 2 weeks before the event.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="row mt-4">
+        <div class="col-lg-12">
+          <div class="info-card">
+            <h3><i class="fas fa-camera"></i> Photography & Recording Policy</h3>
+            <p>Personal photography and social media sharing are encouraged! However:</p>
+            <ul>
+              <li>Flash photography may be restricted during presentations</li>
+              <li>Professional recording equipment requires prior approval</li>
+              <li>Respect exhibitors' requests regarding product photography</li>
+              <li>Tag us on social media: <strong>#PCE2026 #PhilippineCoffeeExpo</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- FAQ Section -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h5>
+                <span><i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> What time should I arrive?</span>
+                <i class="fas fa-chevron-down"></i>
+              </h5>
+            </div>
+            <div class="accordion-body">
+              <p>We recommend arriving at least 30 minutes before the event opens (8:30 AM) to allow time for registration, bag check, and to get a good spot for popular sessions. The venue opens at 8:00 AM for early registration.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h5>
+                <span><i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Is food available at the venue?</span>
+                <i class="fas fa-chevron-down"></i>
+              </h5>
+            </div>
+            <div class="accordion-body">
+              <p>Yes! SMX Convention Center has multiple food courts and restaurants. Additionally, the Mall of Asia complex is adjacent to the venue with hundreds of dining options. Coffee and light refreshments will also be available from exhibitors.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h5>
+                <span><i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Can I re-enter the venue if I leave?</span>
+                <i class="fas fa-chevron-down"></i>
+              </h5>
+            </div>
+            <div class="accordion-body">
+              <p>Yes, you can re-enter the venue on the same day with your ticket and event badge. Make sure to keep your badge visible and have your ticket ready for verification.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h5>
+                <span><i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Are children allowed?</span>
+                <i class="fas fa-chevron-down"></i>
+              </h5>
+            </div>
+            <div class="accordion-body">
+              <p>Children under 12 can enter free when accompanied by a paying adult. However, please note that the event is primarily designed for industry professionals and may not have dedicated children's activities.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h5>
+                <span><i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Is WiFi available?</span>
+                <i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Is WiFi available?</span>
+                <i class="fas fa-chevron-down"></i>
+              </h5>
+            </div>
+            <div class="accordion-body">
+              <p>Yes, free WiFi is available throughout the SMX Convention Center. Network name and password will be provided on your event badge and displayed at the venue.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h5>
+                <span><i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> What if I lose my badge?</span>
+                <i class="fas fa-chevron-down"></i>
+              </h5>
+            </div>
+            <div class="accordion-body">
+              <p>Visit the registration desk with your ticket confirmation and valid ID to get a replacement badge. A small replacement fee may apply.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h5>
+                <span><i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Can I purchase products at the expo?</span>
+                <i class="fas fa-chevron-down"></i>
+              </h5>
+            </div>
+            <div class="accordion-body">
+              <p>Yes! Many exhibitors will have products available for purchase. Payment methods vary by exhibitor, so bring both cash and cards. Some exhibitors may also offer show-exclusive discounts.</p>
+            </div>
+          </div>
+          
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <h5>
+                <span><i class="fas fa-question-circle" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Are there networking opportunities?</span>
+                <i class="fas fa-chevron-down"></i>
+              </h5>
+            </div>
+            <div class="accordion-body">
+              <p>Absolutely! PCE 2026 features dedicated networking sessions, coffee breaks, and evening receptions (for 3-Day and VIP pass holders). The expo floor itself is a great place to connect with industry professionals.</p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+      
+      <div class="text-center mt-5">
+        <p style="font-size: 1.1rem;">Still have questions? <a href="contact.html" class="btn btn-outline">Contact Us</a></p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="section section-dark">
+    <div class="container text-center">
+      <h2 style="color: var(--accent-color);">Ready for PCE 2026?</h2>
+      <p style="font-size: 1.2rem; max-width: 700px; margin: 1.5rem auto; color: var(--light-color);">Get your tickets now and join us for three days of coffee excellence!</p>
+      
+      <div class="btn-group mt-4">
+        <a href="tickets.html" class="btn btn-primary btn-lg">Get Tickets</a>
+        <a href="program.html" class="btn btn-secondary btn-lg">View Program</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Philippine Coffee Expo 2026</h4>
+          <p>The premier coffee industry event in the Philippines, bringing together the entire coffee value chain.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html" class="footer-link">About PCE</a>
+            <a href="theme.html" class="footer-link">2026 Theme</a>
+            <a href="program.html" class="footer-link">Program</a>
+            <a href="speakers.html" class="footer-link">Speakers</a>
+            <a href="exhibitors.html" class="footer-link">Exhibitors</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>For Visitors</h4>
+          <div class="footer-links">
+            <a href="tickets.html" class="footer-link">Get Tickets</a>
+            <a href="visitor-info.html" class="footer-link">Visitor Information</a>
+            <a href="visitor-info.html#faq" class="footer-link">FAQs</a>
+            <a href="visitor-info.html#venue" class="footer-link">Venue & Travel</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <div class="footer-links">
+            <a href="contact.html" class="footer-link">Contact Form

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Meet the expert speakers at PCE 2026 - industry leaders, master roasters, barista champions, and sustainability experts sharing their knowledge.">
+  <meta name="keywords" content="PCE 2026 speakers, coffee experts, barista champions, coffee industry leaders, coffee educators">
+  
+  <title>Speakers - Philippine Coffee Expo 2026</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <style>
+    .filter-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 3rem;
+    }
+    
+    .filter-btn {
+      padding: 0.75rem 1.5rem;
+      background: var(--white);
+      border: 2px solid var(--primary-color);
+      color: var(--primary-color);
+      border-radius: var(--radius-md);
+      cursor: pointer;
+      font-weight: 600;
+      transition: var(--transition-fast);
+    }
+    
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--primary-color);
+      color: var(--white);
+    }
+    
+    .speaker-card {
+      transition: var(--transition-normal);
+      opacity: 1;
+      transform: scale(1);
+    }
+    
+    .speaker-card .card-img {
+      height: 300px;
+      object-fit: cover;
+      object-position: center top;
+    }
+    
+    .speaker-social {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    
+    .speaker-social a {
+      width: 35px;
+      height: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--light-color);
+      border-radius: 50%;
+      color: var(--primary-color);
+      transition: var(--transition-fast);
+    }
+    
+    .speaker-social a:hover {
+      background: var(--primary-color);
+      color: var(--white);
+    }
+    
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.8);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    
+    .modal-content {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      max-width: 800px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+    }
+    
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      width: 40px;
+      height: 40px;
+      background: var(--primary-color);
+      color: var(--white);
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1;
+    }
+    
+    .modal-close:hover {
+      background: var(--dark-color);
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <img src="assets/images/logo/pce-logo.png" alt="Philippine Coffee Expo 2026 Logo" onerror="this.style.display='none'">
+        <span class="logo-text">PCE 2026</span>
+      </div>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="theme.html" class="nav-link">Theme</a></li>
+        <li><a href="program.html" class="nav-link">Program</a></li>
+        <li><a href="speakers.html" class="nav-link">Speakers</a></li>
+        <li><a href="exhibitors.html" class="nav-link">Exhibitors</a></li>
+        <li><a href="tickets.html" class="nav-link btn btn-primary">Get Tickets</a></li>
+      </ul>
+      
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  
+  <!-- Page Hero -->
+  <section class="hero" style="padding: 4rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Expert Speakers</h1>
+        <p>Learn from the best minds in the coffee industry</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Speakers Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Meet Our Speakers</h2>
+        <p class="section-subtitle">Industry leaders, innovators, and experts sharing their knowledge at PCE 2026</p>
+      </div>
+      
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Speakers</button>
+        <button class="filter-btn" data-filter="keynote">Keynote Speakers</button>
+        <button class="filter-btn" data-filter="roasting">Roasting & Processing</button>
+        <button class="filter-btn" data-filter="barista">Barista & Brewing</button>
+        <button class="filter-btn" data-filter="sustainability">Sustainability</button>
+        <button class="filter-btn" data-filter="business">Business & Marketing</button>
+      </div>
+      
+      <!-- Speakers Grid -->
+      <div class="grid grid-4">
+        
+        <!-- Speaker 1 -->
+        <div class="card speaker-card" data-category="keynote">
+          <img src="assets/images/speakers/maria-santos.jpg" alt="Dr. Maria Santos" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Dr.+Maria+Santos'">
+          <div class="card-body">
+            <h4 class="card-title">Dr. Maria Santos</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Coffee Industry Expert</p>
+            <p class="card-text">Leading researcher in Philippine coffee with 20+ years experience in coffee agronomy and market development.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker1">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 2 -->
+        <div class="card speaker-card" data-category="roasting">
+          <img src="assets/images/speakers/juan-delacruz.jpg" alt="Juan dela Cruz" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Juan+dela+Cruz'">
+          <div class="card-body">
+            <h4 class="card-title">Juan dela Cruz</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Agricultural Specialist</p>
+            <p class="card-text">Expert in sustainable farming practices and climate-resilient coffee cultivation methods.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker2">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 3 -->
+        <div class="card speaker-card" data-category="sustainability">
+          <img src="assets/images/speakers/ana-reyes.jpg" alt="Ana Reyes" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Ana+Reyes'">
+          <div class="card-body">
+            <h4 class="card-title">Ana Reyes</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Sustainability Expert</p>
+            <p class="card-text">Advocate for environmental conservation and fair trade practices in coffee production.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker3">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 4 -->
+        <div class="card speaker-card" data-category="barista">
+          <img src="assets/images/speakers/carlos-mendoza.jpg" alt="Carlos Mendoza" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Carlos+Mendoza'">
+          <div class="card-body">
+            <h4 class="card-title">Carlos Mendoza</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">National Barista Champion</p>
+            <p class="card-text">Three-time national champion and international competitor specializing in espresso and latte art.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker4">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 5 -->
+        <div class="card speaker-card" data-category="roasting">
+          <img src="assets/images/speakers/elena-garcia.jpg" alt="Elena Garcia" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Elena+Garcia'">
+          <div class="card-body">
+            <h4 class="card-title">Elena Garcia</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Master Roaster</p>
+            <p class="card-text">Award-winning roaster with expertise in profile development and quality control.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker5">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 6 -->
+        <div class="card speaker-card" data-category="business">
+          <img src="assets/images/speakers/roberto-tan.jpg" alt="Roberto Tan" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Roberto+Tan'">
+          <div class="card-body">
+            <h4 class="card-title">Roberto Tan</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Coffee Entrepreneur</p>
+            <p class="card-text">Successful café chain owner and business consultant for coffee startups.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker6">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 7 -->
+        <div class="card speaker-card" data-category="barista">
+          <img src="assets/images/speakers/lisa-fernandez.jpg" alt="Lisa Fernandez" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Lisa+Fernandez'">
+          <div class="card-body">
+            <h4 class="card-title">Lisa Fernandez</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Q-Grader & Educator</p>
+            <p class="card-text">Licensed Q-Grader and coffee educator specializing in sensory analysis and cupping.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker7">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 8 -->
+        <div class="card speaker-card" data-category="keynote">
+          <img src="assets/images/speakers/david-cruz.jpg" alt="David Cruz" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=David+Cruz'">
+          <div class="card-body">
+            <h4 class="card-title">David Cruz</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Tech Innovation Leader</p>
+            <p class="card-text">Pioneer in coffee technology and digital solutions for supply chain transparency.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker8">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 9 -->
+        <div class="card speaker-card" data-category="sustainability">
+          <img src="assets/images/speakers/carmen-lopez.jpg" alt="Carmen Lopez" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Carmen+Lopez'">
+          <div class="card-body">
+            <h4 class="card-title">Carmen Lopez</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Community Development</p>
+            <p class="card-text">Works with farming communities on empowerment, education, and fair trade practices.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker9">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 10 -->
+        <div class="card speaker-card" data-category="business">
+          <img src="assets/images/speakers/miguel-santos.jpg" alt="Miguel Santos" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Miguel+Santos'">
+          <div class="card-body">
+            <h4 class="card-title">Miguel Santos</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Export Specialist</p>
+            <p class="card-text">Expert in international coffee trade and market access for Philippine coffee.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker10">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 11 -->
+        <div class="card speaker-card" data-category="roasting">
+          <img src="assets/images/speakers/sophia-ramirez.jpg" alt="Sophia Ramirez" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=Sophia+Ramirez'">
+          <div class="card-body">
+            <h4 class="card-title">Sophia Ramirez</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Processing Innovator</p>
+            <p class="card-text">Specialist in experimental processing methods and fermentation techniques.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker11">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Speaker 12 -->
+        <div class="card speaker-card" data-category="barista">
+          <img src="assets/images/speakers/james-wong.jpg" alt="James Wong" class="card-img" onerror="this.src='https://via.placeholder.com/300x300/A0826D/FFFFFF?text=James+Wong'">
+          <div class="card-body">
+            <h4 class="card-title">James Wong</h4>
+            <p class="card-text" style="color: var(--primary-color); font-weight: 600;">Brewing Champion</p>
+            <p class="card-text">International brewing competition winner and specialty coffee consultant.</p>
+            <button class="btn btn-outline btn-sm" data-modal="speaker12">View Full Bio</button>
+            <div class="speaker-social">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+  
+  <!-- Call to Action -->
+  <section class="section section-dark">
+    <div class="container text-center">
+      <h2 style="color: var(--accent-color);">Learn from the Experts</h2>
+      <p style="font-size: 1.2rem; max-width: 700px; margin: 1.5rem auto; color: var(--light-color);">Don't miss the opportunity to learn from these industry leaders. Get your tickets now and reserve your spot at their sessions.</p>
+      
+      <div class="btn-group mt-4">
+        <a href="tickets.html" class="btn btn-primary">Get Your Tickets</a>
+        <a href="program.html" class="btn btn-secondary">View Full Program</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Modal Template (Example for Speaker 1) -->
+  <div id="speaker1" class="modal">
+    <div class="modal-content">
+      <button class="modal-close">&times;</button>
+      <div class="p-4">
+        <div class="row">
+          <div class="col-md-4">
+            <img src="assets/images/speakers/maria-santos.jpg" alt="Dr. Maria Santos" class="img-fluid rounded" onerror="this.src='https://via.placeholder.com/300x400/A0826D/FFFFFF?text=Dr.+Maria+Santos'">
+          </div>
+          <div class="col-md-8">
+            <h2>Dr. Maria Santos</h2>
+            <p style="color: var(--primary-color); font-weight: 600; font-size: 1.2rem;">Coffee Industry Expert</p>
+            
+            <h4 class="mt-4">Biography</h4>
+            <p>Dr. Maria Santos is a leading authority on Philippine coffee with over 20 years of experience in coffee agronomy, market development, and industry research. She holds a Ph.D. in Agricultural Sciences and has dedicated her career to elevating Philippine coffee on the global stage.</p>
+            <p>Her research focuses on climate-resilient farming practices, quality improvement, and sustainable market development. Dr. Santos has worked with coffee farming communities across the Philippines, helping them improve their practices and access better markets.</p>
+            
+            <h4 class="mt-4">Expertise</h4>
+            <ul>
+              <li>Coffee Agronomy & Cultivation</li>
+              <li>Market Development & Trade</li>
+              <li>Quality Control & Standards</li>
+              <li>Climate Resilience</li>
+              <li>Industry Research & Analysis</li>
+            </ul>
+            
+            <h4 class="mt-4">PCE 2026 Sessions</h4>
+            <ul>
+              <li><strong>Keynote:</strong> The Future of Philippine Coffee (Day 1, 9:30 AM)</li>
+            </ul>
+            
+            <div class="speaker-social mt-4">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Additional modals would follow the same pattern for other speakers -->
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Philippine Coffee Expo 2026</h4>
+          <p>The premier coffee industry event in the Philippines, bringing together the entire coffee value chain.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html" class="footer-link">About PCE</a>
+            <a href="theme.html" class="footer-link">2026 Theme</a>
+            <a href="program.html" class="footer-link">Program</a>
+            <a href="speakers.html" class="footer-link">Speakers</a>
+            <a href="exhibitors.html" class="footer-link">Exhibitors</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>For Visitors</h4>
+          <div class="footer-links">
+            <a href="tickets.html" class="footer-link">Get Tickets</a>
+            <a href="visitor-info.html" class="footer-link">Visitor Information</a>
+            <a href="visitor-info.html#faq" class="footer-link">FAQs</a>
+            <a href="visitor-info.html#venue" class="footer-link">Venue & Travel</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <div class="footer-links">
+            <a href="contact.html" class="footer-link">Contact Form</a>
+            <a href="mailto:info@philippinecoffeeexpo.com" class="footer-link">info@philippinecoffeeexpo.com</a>
+            <a href="tel:+63123456789" class="footer-link">+63 (2) 1234-5678</a>
+            <a href="industry.html" class="footer-link">Industry Features</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Philippine Coffee Expo. All rights reserved. | Organized by Philippine Coffee Guild</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Back to Top Button -->
+  <button id="backToTop" style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; background-color: var(--primary-color); color: white; border: none; border-radius: 50%; cursor: pointer; display: none; align-items: center; justify-content: center; box-shadow: var(--shadow-lg); z-index: 999; transition: var(--transition-normal);" onmouseover="this.style.backgroundColor='var(--dark-color)'" onmouseout="this.style.backgroundColor='var(--primary-color)'">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom JavaScript -->
+  <script src="assets/js/main.js"></script>
+  
+  <script>
+    // Initialize filter functionality
+    document.addEventListener('DOMContentLoaded', function() {
+      initFilter('.filter-btn', '.speaker-card');
+    });
+  </script>
+  
+</body>
+</html>

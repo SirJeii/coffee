@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="View the complete PCE 2026 program schedule including Main Stage sessions, Breakout workshops, Coffee Stages, and special events. March 15-17, 2026.">
+  <meta name="keywords" content="PCE 2026 program, coffee expo schedule, coffee workshops, coffee seminars, barista competitions">
+  
+  <title>Program & Schedule - Philippine Coffee Expo 2026</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo/favicon.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <style>
+    .tabs {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      border-bottom: 2px solid var(--light-color);
+      flex-wrap: wrap;
+    }
+    
+    .tab-button {
+      padding: 1rem 2rem;
+      background: none;
+      border: none;
+      border-bottom: 3px solid transparent;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text-light);
+      transition: var(--transition-fast);
+      font-size: 1rem;
+    }
+    
+    .tab-button:hover {
+      color: var(--primary-color);
+    }
+    
+    .tab-button.active {
+      color: var(--primary-color);
+      border-bottom-color: var(--primary-color);
+    }
+    
+    .tab-content {
+      display: none;
+    }
+    
+    .tab-content.active {
+      display: block;
+      animation: fadeIn 0.3s ease-in;
+    }
+    
+    .schedule-item {
+      background: var(--white);
+      border-left: 4px solid var(--primary-color);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition-normal);
+    }
+    
+    .schedule-item:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateX(5px);
+    }
+    
+    .schedule-time {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 0.5rem;
+    }
+    
+    .schedule-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--dark-color);
+      margin-bottom: 0.5rem;
+    }
+    
+    .schedule-speaker {
+      color: var(--text-light);
+      font-style: italic;
+      margin-bottom: 0.5rem;
+    }
+    
+    .schedule-description {
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+    
+    .schedule-tag {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      background: var(--light-color);
+      color: var(--primary-color);
+      border-radius: 20px;
+      font-size: 0.85rem;
+      margin-right: 0.5rem;
+      margin-top: 0.5rem;
+    }
+    
+    .legend {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+      padding: 1rem;
+      background: var(--light-color);
+      border-radius: var(--radius-md);
+    }
+    
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    
+    .legend-color {
+      width: 20px;
+      height: 20px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <img src="assets/images/logo/pce-logo.png" alt="Philippine Coffee Expo 2026 Logo" onerror="this.style.display='none'">
+        <span class="logo-text">PCE 2026</span>
+      </div>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="theme.html" class="nav-link">Theme</a></li>
+        <li><a href="program.html" class="nav-link">Program</a></li>
+        <li><a href="speakers.html" class="nav-link">Speakers</a></li>
+        <li><a href="exhibitors.html" class="nav-link">Exhibitors</a></li>
+        <li><a href="tickets.html" class="nav-link btn btn-primary">Get Tickets</a></li>
+      </ul>
+      
+      <div class="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+  
+  <!-- Page Hero -->
+  <section class="hero" style="padding: 4rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Program & Schedule</h1>
+        <p>Three days of coffee excellence, learning, and networking</p>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <i class="fas fa-calendar-alt"></i>
+            <span>March 15-17, 2026</span>
+          </div>
+          <div class="hero-meta-item">
+            <i class="fas fa-clock"></i>
+            <span>9:00 AM - 6:00 PM Daily</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Program Overview Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Event Overview</h2>
+      </div>
+      
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-body text-center">
+            <i class="fas fa-microphone-alt fa-3x mb-3" style="color: var(--primary-color);"></i>
+            <h4 class="card-title">Main Stage</h4>
+            <p class="card-text">Keynote presentations, panel discussions, and industry insights from leading experts and thought leaders.</p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body text-center">
+            <i class="fas fa-chalkboard-teacher fa-3x mb-3" style="color: var(--primary-color);"></i>
+            <h4 class="card-title">Breakout Sessions</h4>
+            <p class="card-text">Hands-on workshops, technical training, and specialized seminars on various coffee topics.</p>
+          </div>
+        </div>
+        
+        <div class="card">
+          <div class="card-body text-center">
+            <i class="fas fa-coffee fa-3x mb-3" style="color: var(--primary-color);"></i>
+            <h4 class="card-title">Coffee Stages</h4>
+            <p class="card-text">Live demonstrations, cupping sessions, brewing competitions, and interactive coffee experiences.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-4">
+        <a href="assets/documents/PCE2026-Program-Schedule.pdf" class="btn btn-primary" download>
+          <i class="fas fa-download"></i> Download Full Schedule (PDF)
+        </a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Schedule Section -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Detailed Schedule</h2>
+      </div>
+      
+      <!-- Legend -->
+      <div class="legend">
+        <div class="legend-item">
+          <div class="legend-color" style="background-color: #6F4E37;"></div>
+          <span>Main Stage</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background-color: #4CAF50;"></div>
+          <span>Breakout Session</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background-color: #FF9800;"></div>
+          <span>Coffee Stage</span>
+        </div>
+        <div class="legend-item">
+          <div class="legend-color" style="background-color: #2196F3;"></div>
+          <span>Special Event</span>
+        </div>
+      </div>
+      
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab-button active" data-tab="day1">Day 1 - March 15</button>
+        <button class="tab-button" data-tab="day2">Day 2 - March 16</button>
+        <button class="tab-button" data-tab="day3">Day 3 - March 17</button>
+      </div>
+      
+      <!-- Day 1 Content -->
+      <div id="day1" class="tab-content active">
+        <h3 class="mb-4">Friday, March 15, 2026 - Opening Day</h3>
+        
+        <div class="schedule-item" style="border-left-color: #2196F3;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 8:00 AM - 9:00 AM</div>
+          <div class="schedule-title">Registration & Welcome Coffee</div>
+          <div class="schedule-description">Check-in, collect badges, and enjoy complimentary coffee while networking with fellow attendees.</div>
+          <span class="schedule-tag">Special Event</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 9:00 AM - 9:30 AM</div>
+          <div class="schedule-title">Opening Ceremony & Welcome Address</div>
+          <div class="schedule-speaker">Philippine Coffee Guild Leadership</div>
+          <div class="schedule-description">Official opening of PCE 2026, welcome remarks, and introduction to the event theme "Brewing Tomorrow: Sustainability, Innovation, Community".</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 9:30 AM - 10:30 AM</div>
+          <div class="schedule-title">Keynote: The Future of Philippine Coffee</div>
+          <div class="schedule-speaker">Dr. Maria Santos, Coffee Industry Expert</div>
+          <div class="schedule-description">An inspiring look at the opportunities and challenges facing Philippine coffee, with insights on market trends, sustainability, and global positioning.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #4CAF50;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 10:45 AM - 12:00 PM</div>
+          <div class="schedule-title">Workshop: Sustainable Coffee Farming Practices</div>
+          <div class="schedule-speaker">Juan dela Cruz, Agricultural Specialist</div>
+          <div class="schedule-description">Hands-on workshop covering climate-resilient farming, soil health, water conservation, and organic practices for coffee cultivation.</div>
+          <span class="schedule-tag">Breakout Session</span>
+          <span class="schedule-tag">Limited Seats</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #FF9800;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 10:45 AM - 12:00 PM</div>
+          <div class="schedule-title">Live Demo: Coffee Processing Methods</div>
+          <div class="schedule-speaker">Ana Reyes, Processing Expert</div>
+          <div class="schedule-description">Live demonstration of various coffee processing methods including washed, natural, honey, and experimental processes.</div>
+          <span class="schedule-tag">Coffee Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #2196F3;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 12:00 PM - 1:30 PM</div>
+          <div class="schedule-title">Lunch Break & Networking</div>
+          <div class="schedule-description">Enjoy lunch at the food court and network with exhibitors, speakers, and fellow attendees.</div>
+          <span class="schedule-tag">Break</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 1:30 PM - 2:30 PM</div>
+          <div class="schedule-title">Panel Discussion: Building Sustainable Supply Chains</div>
+          <div class="schedule-speaker">Moderated by Carlos Mendoza</div>
+          <div class="schedule-description">Industry leaders discuss fair trade, direct trade, transparency, and building equitable partnerships throughout the coffee value chain.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #4CAF50;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 2:45 PM - 4:00 PM</div>
+          <div class="schedule-title">Masterclass: Roasting Science & Techniques</div>
+          <div class="schedule-speaker">Master Roaster Elena Garcia</div>
+          <div class="schedule-description">Deep dive into roasting profiles, heat application, development time, and achieving desired flavor profiles for different coffee origins.</div>
+          <span class="schedule-tag">Breakout Session</span>
+          <span class="schedule-tag">Advanced</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #FF9800;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 2:45 PM - 4:00 PM</div>
+          <div class="schedule-title">Cupping Session: Philippine Coffee Regions</div>
+          <div class="schedule-speaker">Q-Grader Team</div>
+          <div class="schedule-description">Guided cupping of coffees from different Philippine regions - Benguet, Sagada, Davao, Bukidnon, and more. Learn to identify regional characteristics.</div>
+          <span class="schedule-tag">Coffee Stage</span>
+          <span class="schedule-tag">Interactive</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 4:15 PM - 5:15 PM</div>
+          <div class="schedule-title">Fireside Chat: From Farm to Global Markets</div>
+          <div class="schedule-speaker">Successful Coffee Exporters</div>
+          <div class="schedule-description">Intimate conversation with exporters who have successfully brought Philippine coffee to international markets, sharing their journey and lessons learned.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #2196F3;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 5:30 PM - 7:00 PM</div>
+          <div class="schedule-title">Opening Night Reception</div>
+          <div class="schedule-description">Exclusive networking reception with coffee tastings, light refreshments, and live music. Great opportunity to connect with industry professionals.</div>
+          <span class="schedule-tag">Special Event</span>
+          <span class="schedule-tag">3-Day Pass Holders</span>
+        </div>
+      </div>
+      
+      <!-- Day 2 Content -->
+      <div id="day2" class="tab-content">
+        <h3 class="mb-4">Saturday, March 16, 2026 - Innovation Day</h3>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 9:00 AM - 10:00 AM</div>
+          <div class="schedule-title">Keynote: Technology & Innovation in Coffee</div>
+          <div class="schedule-speaker">Tech Industry Leader</div>
+          <div class="schedule-description">Exploring how technology is transforming coffee production, processing, quality control, and market access.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #4CAF50;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 10:15 AM - 11:30 AM</div>
+          <div class="schedule-title">Workshop: Barista Skills - Espresso Fundamentals</div>
+          <div class="schedule-speaker">National Barista Champion</div>
+          <div class="schedule-description">Hands-on training covering espresso extraction, milk steaming, latte art basics, and workflow efficiency.</div>
+          <span class="schedule-tag">Breakout Session</span>
+          <span class="schedule-tag">Beginner-Intermediate</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #FF9800;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 10:15 AM - 11:30 AM</div>
+          <div class="schedule-title">Brewing Competition: Pour Over Challenge</div>
+          <div class="schedule-speaker">Judged by Coffee Experts</div>
+          <div class="schedule-description">Watch competitors showcase their pour-over brewing skills. Open to all attendees - register at the Coffee Stage.</div>
+          <span class="schedule-tag">Coffee Stage</span>
+          <span class="schedule-tag">Competition</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 11:45 AM - 12:45 PM</div>
+          <div class="schedule-title">Panel: Women in Coffee Leadership</div>
+          <div class="schedule-speaker">Female Industry Leaders</div>
+          <div class="schedule-description">Celebrating and discussing the vital role of women throughout the coffee value chain, from farming to business leadership.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #2196F3;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 1:00 PM - 2:30 PM</div>
+          <div class="schedule-title">Kape't Kwentuhan Lunch</div>
+          <div class="schedule-description">Exclusive VIP lunch with intimate discussions, networking, and special guest speakers. VIP ticket holders only.</div>
+          <span class="schedule-tag">Special Event</span>
+          <span class="schedule-tag">VIP Only</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #4CAF50;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 2:45 PM - 4:00 PM</div>
+          <div class="schedule-title">Workshop: Coffee Business Fundamentals</div>
+          <div class="schedule-speaker">Business Consultant</div>
+          <div class="schedule-description">Essential business skills for coffee entrepreneurs - pricing, marketing, financial management, and scaling your coffee business.</div>
+          <span class="schedule-tag">Breakout Session</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #FF9800;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 2:45 PM - 4:00 PM</div>
+          <div class="schedule-title">Latte Art Throwdown</div>
+          <div class="schedule-speaker">Barista Competition</div>
+          <div class="schedule-description">Exciting latte art competition featuring the best baristas. Watch incredible designs come to life!</div>
+          <span class="schedule-tag">Coffee Stage</span>
+          <span class="schedule-tag">Competition</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 4:15 PM - 5:15 PM</div>
+          <div class="schedule-title">Innovation Showcase: New Products & Technologies</div>
+          <div class="schedule-speaker">Exhibitor Presentations</div>
+          <div class="schedule-description">Leading exhibitors present their latest innovations in equipment, processing, packaging, and coffee products.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #2196F3;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 6:00 PM - 8:00 PM</div>
+          <div class="schedule-title">Coffee & Culture Night</div>
+          <div class="schedule-description">Celebration of Philippine coffee culture with traditional music, cultural performances, and regional coffee tastings.</div>
+          <span class="schedule-tag">Special Event</span>
+        </div>
+      </div>
+      
+      <!-- Day 3 Content -->
+      <div id="day3" class="tab-content">
+        <h3 class="mb-4">Sunday, March 17, 2026 - Community Day</h3>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 9:00 AM - 10:00 AM</div>
+          <div class="schedule-title">Keynote: Building Coffee Communities</div>
+          <div class="schedule-speaker">Community Development Expert</div>
+          <div class="schedule-description">How coffee can drive community development, create opportunities, and preserve cultural heritage.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #4CAF50;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 10:15 AM - 11:30 AM</div>
+          <div class="schedule-title">Workshop: Home Brewing Mastery</div>
+          <div class="schedule-speaker">Coffee Educators</div>
+          <div class="schedule-description">Perfect for coffee enthusiasts! Learn various brewing methods - French press, V60, Aeropress, and more.</div>
+          <span class="schedule-tag">Breakout Session</span>
+          <span class="schedule-tag">All Levels</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #FF9800;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 10:15 AM - 11:30 AM</div>
+          <div class="schedule-title">Coffee Tasting Journey</div>
+          <div class="schedule-speaker">Coffee Sommeliers</div>
+          <div class="schedule-description">Guided tasting exploring different coffee origins, processing methods, and roast profiles. Develop your palate!</div>
+          <span class="schedule-tag">Coffee Stage</span>
+          <span class="schedule-tag">Interactive</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 11:45 AM - 12:45 PM</div>
+          <div class="schedule-title">Panel: Youth in Coffee - Next Generation Leaders</div>
+          <div class="schedule-speaker">Young Coffee Professionals</div>
+          <div class="schedule-description">Young entrepreneurs and professionals share their perspectives on the future of coffee and attracting youth to the industry.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #4CAF50;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 1:00 PM - 2:15 PM</div>
+          <div class="schedule-title">Workshop: Coffee & Food Pairing</div>
+          <div class="schedule-speaker">Culinary Expert & Coffee Specialist</div>
+          <div class="schedule-description">Discover the art of pairing coffee with food. Taste combinations and learn principles of complementary flavors.</div>
+          <span class="schedule-tag">Breakout Session</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #FF9800;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 1:00 PM - 2:15 PM</div>
+          <div class="schedule-title">Barista Championship Finals</div>
+          <div class="schedule-speaker">Top Competitors</div>
+          <div class="schedule-description">Watch the best baristas compete for the PCE 2026 Championship title. Incredible skills on display!</div>
+          <span class="schedule-tag">Coffee Stage</span>
+          <span class="schedule-tag">Competition Finals</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 2:30 PM - 3:30 PM</div>
+          <div class="schedule-title">The State of Philippine Coffee: Industry Report</div>
+          <div class="schedule-speaker">Philippine Coffee Guild</div>
+          <div class="schedule-description">Comprehensive overview of the Philippine coffee industry - statistics, trends, challenges, and opportunities for growth.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #6F4E37;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 3:45 PM - 4:45 PM</div>
+          <div class="schedule-title">Closing Ceremony & Awards</div>
+          <div class="schedule-speaker">PCE 2026 Organizers</div>
+          <div class="schedule-description">Recognition of outstanding exhibitors, competition winners, and contributors. Closing remarks and preview of PCE 2027.</div>
+          <span class="schedule-tag">Main Stage</span>
+        </div>
+        
+        <div class="schedule-item" style="border-left-color: #2196F3;">
+          <div class="schedule-time"><i class="fas fa-clock"></i> 5:00 PM - 6:00 PM</div>
+          <div class="schedule-title">Farewell Coffee & Networking</div>
+          <div class="schedule-description">Final opportunity to connect with new friends and colleagues over coffee. Exchange contacts and plan future collaborations.</div>
+          <span class="schedule-tag">Special Event</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- CTA Section -->
+  <section class="section">
+    <div class="container text-center">
+      <h2>Don't Miss Out!</h2>
+      <p style="font-size: 1.2rem; max-width: 700px; margin: 1.5rem auto;">Secure your spot at PCE 2026 and experience three days of incredible programming, networking, and coffee excellence.</p>
+      
+      <div class="btn-group mt-4">
+        <a href="tickets.html" class="btn btn-primary">Get Your Tickets Now</a>
+        <a href="speakers.html" class="btn btn-outline">View All Speakers</a>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Philippine Coffee Expo 2026</h4>
+          <p>The premier coffee industry event in the Philippines, bringing together the entire coffee value chain.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html" class="footer-link">About PCE</a>
+            <a href="theme.html" class="footer-link">2026 Theme</a>
+            <a href="program.html" class="footer-link">Program</a>
+            <a href="speakers.html" class="footer-link">Speakers</a>
+            <a href="exhibitors.html" class="footer-link">Exhibitors</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>For Visitors</h4>
+          <div class="footer-links">
+            <a href="tickets.html" class="footer-link">Get Tickets</a>
+            <a href="visitor-info.
